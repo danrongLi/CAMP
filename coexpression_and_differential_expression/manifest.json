@@ -1,0 +1,189 @@
+{
+  "contrast": "COVID cell type versus remaining COVID observations",
+  "common_types": [
+    "CD14 Monocyte",
+    "CD8m T",
+    "CD4m T",
+    "CD4n T",
+    "NK",
+    "B",
+    "IgG PB",
+    "Class-switched B",
+    "IgA PB",
+    "RBC",
+    "CD8eff T",
+    "Platelet",
+    "CD4 T",
+    "CD16 Monocyte",
+    "Neutrophil",
+    "DC",
+    "SC & Eosinophil",
+    "Activated Granulocyte"
+  ],
+  "fixed_boxes": [
+    {
+      "cell_type": "CD14 Monocyte",
+      "gene": "HBA1"
+    },
+    {
+      "cell_type": "Platelet",
+      "gene": "IGHA1"
+    }
+  ],
+  "predetermined_box_candidates": [
+    {
+      "cell_type": "CD14 Monocyte",
+      "gene": "HBA1"
+    },
+    {
+      "cell_type": "Platelet",
+      "gene": "IGHA1"
+    }
+  ],
+  "display_genes": 77,
+  "comparisons": {
+    "previous_common": [
+      "CD14 Monocyte",
+      "CD8m T",
+      "CD4m T",
+      "CD4n T",
+      "NK",
+      "B",
+      "IgG PB",
+      "Class-switched B",
+      "IgA PB",
+      "RBC",
+      "CD8eff T",
+      "Platelet",
+      "CD4 T",
+      "Neutrophil",
+      "DC",
+      "SC & Eosinophil",
+      "Activated Granulocyte"
+    ],
+    "new_common": [
+      "CD14 Monocyte",
+      "CD8m T",
+      "CD4m T",
+      "CD4n T",
+      "NK",
+      "B",
+      "IgG PB",
+      "Class-switched B",
+      "IgA PB",
+      "RBC",
+      "CD8eff T",
+      "Platelet",
+      "CD4 T",
+      "CD16 Monocyte",
+      "Neutrophil",
+      "DC",
+      "SC & Eosinophil",
+      "Activated Granulocyte"
+    ],
+    "paired_types": [
+      "CD14 Monocyte",
+      "CD8m T",
+      "CD4m T",
+      "CD4n T",
+      "NK",
+      "B",
+      "IgG PB",
+      "Class-switched B",
+      "IgA PB",
+      "RBC",
+      "CD8eff T",
+      "Platelet",
+      "CD4 T",
+      "Neutrophil",
+      "DC",
+      "SC & Eosinophil",
+      "Activated Granulocyte"
+    ],
+    "added_types": [
+      "CD16 Monocyte"
+    ],
+    "removed_types": []
+  },
+  "preparation": {
+    "source_hashes": {
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_fixed_partitions_v1/data/shared_sct_log1p.h5ad": "af780ade0154a95fbe6b0c7d867e9687d30f49ba366da0472e555f508afcd1a4",
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_fixed_partitions_v1/data/shared_memberships.csv.gz": "9eb1f80db1f0d0d9ab5066f04b886bb038abef7b4fa6302f55c9611bb7adfccb",
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_fixed_partitions_v1/data/shared_cell_metadata.csv.gz": "2cbd7572f494e728d7932d7a5fe12335b45c6ec98b7252eb7cf184356d6053b5"
+    },
+    "profile_hashes": {
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_members_only_v1/data/metacells/camp1.h5ad": "7ce374ff567524208462be3425b95eb4c1687e6f637f9c0ff8d9f29b8c2914ce",
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_members_only_v1/data/metacells/camp2.h5ad": "301304b3033a2d9e17285ba07d5dd771b250b0c0a85cb0768f6df83da8a6f5b3",
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_members_only_v1/data/metacells/camp3.h5ad": "1463ae2f2b8908b04fceb83ac1d66da52472fe625c5045dde92604e2d335d67a",
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_members_only_v1/data/metacells/camp4.h5ad": "872b3f3c7d1fd62f3d23866d92f1265c329b07e057d8beec58cf7d56646ffa17",
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_members_only_v1/data/metacells/seacells.h5ad": "15db6a11660cf19d08bb7081e57d835ba575564b25661df4bd85d90c9e25f2eb",
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_members_only_v1/data/metacells/supercell.h5ad": "13e0108c9277d159723ab2702fabedf9031ca33117406d7ca2a161a7be7ebd22",
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_members_only_v1/data/metacells/metacell.h5ad": "edb5f0964e086bbf16e99aada0a28ce5a3f89cd8c1920ab45fca4cab296d4a63",
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_members_only_v1/data/metacells/metacell2.h5ad": "a8619747c4144929896cb80efded0f010fe06048c0534190f5ef7494212565a0",
+      "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_members_only_v1/data/metacells/metaq.h5ad": "4224ee18877e18cd539ff4b313dd252df492607ea3947832b90c06543276d7e6"
+    },
+    "common_types": [
+      "CD14 Monocyte",
+      "CD8m T",
+      "CD4m T",
+      "CD4n T",
+      "NK",
+      "B",
+      "IgG PB",
+      "Class-switched B",
+      "IgA PB",
+      "RBC",
+      "CD8eff T",
+      "Platelet",
+      "CD4 T",
+      "CD16 Monocyte",
+      "Neutrophil",
+      "DC",
+      "SC & Eosinophil",
+      "Activated Granulocyte"
+    ],
+    "covid_cells": 22153,
+    "genes": 26361,
+    "source_partition_selection": "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_fixed_partitions_v1/audit/selected_partitions.csv",
+    "same_individual_covid_reference_as_previous": true,
+    "full_reference_checks_sha256": "e473b5aea0ee879fd1d32acc46fad48611f58e2e170f4cf297b103154b29139e"
+  },
+  "previous_files_unchanged": true,
+  "previous_file_hashes": {
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/heatmap_compact_3col_v3/output/pdf/covid_lfc_ranks_main_camp1_camp4_3col_position_labels_tight_y.pdf": "e2a929a3dc4a561abcfce051a53029aded8489b054029882d46216f920061676",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/heatmap_compact_3col_v2/output/pdf/covid_lfc_ranks_main_camp1_camp4_3col_position_labels.pdf": "9030fc81f686ea087ffd76a1add0aae511fd4dde864ad6dddc07c86f93e748ad",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/output/pdf/covid_metaq_lfc_ranks_healthy_reference_genes.pdf": "1d2b97b730237944ff74e6d61606c4473cc0dd3ed4e921cd912943dd0cd511cb",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/output/pdf/healthy_celltype_kendall_boxplot.pdf": "85b8d429126cd94c44b95c94f5101bbe8ea09451f2a1e86ae30c251c82c6b8f7",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/output/pdf/covid_metaq_lfc_ranks_all_eligible_types.pdf": "68d96815556cf58219340552937e26f1fc9e35ede28a559cf000cefaadc9cd2a",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/output/pdf/covid_metaq_lfc_ranks_6_types_clean.pdf": "42745274f58626875cdd7270aaae85883d82325d42dd891e1a9fb99b2e5dcee7",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/output/pdf/covid_metaq_lfc_values_6_types_clean.pdf": "6f19b4af02faf17fc38d294d4ccb8c499ecd32517d8055b25f34fe98945ec258",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/output/pdf/covid_lfc_rank_marker_examples_detail.pdf": "49e49f2ad36524aaf4406fb7e4398f1c81745db74342ce081122182054373ce3",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/output/pdf/covid_celltype_kendall_boxplot.pdf": "af40fa3577a1793b7f9abdac6ed76b729b7bb436a1a09c0f222792d4c643012c",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/output/pdf/covid_metaq_lfc_ranks_all_eligible_types_boxed.pdf": "8c5791c69c42b026cbe9f358d4de482d47f0ab59c4349e6c92df179a7c1a22e0",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/output/pdf/healthy_covid_kendall_paired_common_types.pdf": "ed1278374cd125271fa4a29aaf81f1e01cb9969a2643829adff13f6c13b46c80",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/output/pdf/covid_metaq_lfc_ranks_17_types_camp1_camp4_baselines_boxed.pdf": "163f359cfb95ad4dce5f61a4d27d8de0998a604b438c14d4bbef6463a3a16192",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/output/pdf/covid_metaq_lfc_ranks_6_types_boxed.pdf": "40b34edc1ded829ab6fe0fd43fae4f3f5309e6cf195eb7824df84c428c573395",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/heatmap_readability_v2/output/pdf/covid_lfc_ranks_supp_all_methods_large_titles_gene_key.pdf": "b9e126f1a6701b7c41545cc2681bb26337d69e4e5cfccd7470e3e91052d3a4fb",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/heatmap_readability_v2/output/pdf/covid_lfc_ranks_main_camp1_camp4_large_titles_gene_key.pdf": "a78b637ac4fa27f0be2d0d020ebbb22cd9fdf00aea2135460621e73a269d4073",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/heatmap_compact_3col_v1/output/pdf/supp_covid_heatmap_row_key.pdf": "a7be85a589eccd806ed48577922713a724eb9b194394c48f8b967facb3b47bad",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/heatmap_compact_3col_v1/output/pdf/covid_lfc_ranks_main_camp1_camp4_3col_row_numbers.pdf": "095355df73c8cf98acc853bfa862e3c4394447b713a7cd044f427510afc6c9e4",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/heatmap_compact_3col_v1/output/pdf/covid_lfc_ranks_main_camp1_camp4_3col_no_y_labels.pdf": "3474ec379171d2553184d168de57ab867464ef7f2aba4d9288e445674d20cf9c",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_v1/compute_covid.py": "aeb8709d45891fd88b0089829f6a1ed23c1689151fed2d9b5513ee4662251c07",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_fixed_partitions_v1/run_de_benchmark.py": "baa4c01c047ab01e00b397710e987b635da8cccdc0f751861494d660bef0ecd7"
+  },
+  "scanpy": "1.9.6",
+  "scipy": "1.11.4",
+  "numpy": "1.26.4",
+  "pandas": "2.2.1",
+  "anndata": "0.11.3",
+  "compute_script_sha256": "23b32a00a4818c6ad24ee0dbed78f7d1da68960461f448ef6d8a68a59c487361",
+  "reused_compute_sha256": "aeb8709d45891fd88b0089829f6a1ed23c1689151fed2d9b5513ee4662251c07",
+  "top_n": 2000,
+  "missing_rank": 2001,
+  "kendall_variant": "b",
+  "expression_aggregation": "log1p(mean(expm1(stored log1p SCT corrected counts)))",
+  "annotation": "modal cell type among retained COVID members only",
+  "protocol_sha256": "ff9cb8d4d7236344ea2407b0eda70e10ce30b040282f7c6f64f47a56a7859027",
+  "protocol_sha256_at_computation": "a245fcbfb450ba7341ed7dc4b9cb9ca5120d9ad42da5e5b578f2fb8b078f6a51",
+  "protocol_documentation_amendment": "After computation, narrow the description of protected historical files and clarify cache-resume limits. No scientific parameters, code, numerical results, or selections changed."
+}

@@ -1,0 +1,956 @@
+{
+  "source": "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_members_only_v1/results/display_data.json",
+  "prior_validation": "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/fig6_sensitivity_20260921/figure_layout_v3/de/fig6D_mean_absolute_rank_error_all_methods_horizontal_positions_large_fonts_plain_overall_top3_bold_validation.json",
+  "source_md5": {
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/de_two_tasks_fixed_partitions_v2/celltype_covid_members_only_v1/results/display_data.json": "396361d4d884538efa323768e6a9255f",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/fig6_sensitivity_20260921/figure_layout_v3/de/fig6D_mean_absolute_rank_error_all_methods_horizontal_positions_large_fonts_plain_overall_top3_bold_validation.json": "8b7faa60cd7c71c13ec4066791226fbd"
+  },
+  "sources_unchanged": true,
+  "n_cell_types": 18,
+  "n_genes": 77,
+  "n_points_per_method": 18,
+  "total_points": 162,
+  "per_celltype_formula": "E_mc = sum_g abs(rank_mcg - rank_full_cg) / 77",
+  "overall_formula": "E_m = sum_c E_mc / 18 = sum_cg abs(rank_mcg - rank_full_cg) / 1386",
+  "sd_formula": "sqrt(sum_c (E_mc - E_m)^2 / (18-1))",
+  "sd_interpretation": "Descriptive sample standard deviation across the 18 cell types, not standard error or donor/trial variation.",
+  "boxplot": "Median line, 25th-75th percentile box, whiskers at extreme observed values within 1.5 IQR of each quartile. All 18 points displayed once, including outliers.",
+  "ranks": "Within-row signed-LFC ranks of the same 77 displayed genes, distinct from Wilcoxon-score ranks used for Kendall tau.",
+  "styling": "Title: Mean absolute rank error. No y-axis label or internal gridlines. Original method order and colors. Helvetica: title28pt, methodlabels26pt, y-ticks23pt.",
+  "summary": [
+    {
+      "method": "CAMP1",
+      "n": 18,
+      "mean": 6.595959595959596,
+      "sd": 2.9116063584721208,
+      "median": 5.9090909090909092,
+      "q1": 4.9805194805194803,
+      "q3": 6.5454545454545459,
+      "whisker_low": 3.8441558441558441,
+      "whisker_high": 6.5974025974025974,
+      "minimum": 3.8441558441558441,
+      "maximum": 14.727272727272727
+    },
+    {
+      "method": "CAMP2",
+      "n": 18,
+      "mean": 9.0505050505050502,
+      "sd": 4.08759099769944,
+      "median": 7.6103896103896105,
+      "q1": 6.4675324675324681,
+      "q3": 10.2012987012987,
+      "whisker_low": 3.7662337662337664,
+      "whisker_high": 13.844155844155845,
+      "minimum": 3.7662337662337664,
+      "maximum": 17.740259740259742
+    },
+    {
+      "method": "CAMP3",
+      "n": 18,
+      "mean": 7.4271284271284275,
+      "sd": 3.2601462160023655,
+      "median": 5.9350649350649345,
+      "q1": 5.0974025974025974,
+      "q3": 10.071428571428571,
+      "whisker_low": 3.6103896103896105,
+      "whisker_high": 15.636363636363637,
+      "minimum": 3.6103896103896105,
+      "maximum": 15.636363636363637
+    },
+    {
+      "method": "CAMP4",
+      "n": 18,
+      "mean": 6.5699855699855698,
+      "sd": 1.1561307177658773,
+      "median": 6.3506493506493502,
+      "q1": 5.9220779220779223,
+      "q3": 7.3116883116883118,
+      "whisker_low": 4.6753246753246751,
+      "whisker_high": 8.5194805194805188,
+      "minimum": 4.6753246753246751,
+      "maximum": 8.5194805194805188
+    },
+    {
+      "method": "SEACells",
+      "n": 18,
+      "mean": 6.6969696969696972,
+      "sd": 2.3157833618557997,
+      "median": 6.0649350649350655,
+      "q1": 4.7922077922077921,
+      "q3": 8.0129870129870131,
+      "whisker_low": 4,
+      "whisker_high": 11.2987012987013,
+      "minimum": 4,
+      "maximum": 11.2987012987013
+    },
+    {
+      "method": "SuperCell",
+      "n": 18,
+      "mean": 6.8470418470418473,
+      "sd": 1.9917012330824979,
+      "median": 6.5584415584415581,
+      "q1": 5.5064935064935074,
+      "q3": 8.2597402597402603,
+      "whisker_low": 2.9350649350649349,
+      "whisker_high": 10.363636363636363,
+      "minimum": 2.9350649350649349,
+      "maximum": 10.363636363636363
+    },
+    {
+      "method": "MetaCell",
+      "n": 18,
+      "mean": 7.8715728715728712,
+      "sd": 3.0050139788863364,
+      "median": 8.0779220779220786,
+      "q1": 5.5844155844155843,
+      "q3": 8.9610389610389607,
+      "whisker_low": 2.9610389610389611,
+      "whisker_high": 12.415584415584416,
+      "minimum": 2.9610389610389611,
+      "maximum": 14.571428571428571
+    },
+    {
+      "method": "MetaCell2",
+      "n": 18,
+      "mean": 11.138528138528139,
+      "sd": 3.836066582306227,
+      "median": 10.207792207792208,
+      "q1": 8.3831168831168821,
+      "q3": 13.071428571428571,
+      "whisker_low": 6.2077922077922079,
+      "whisker_high": 20,
+      "minimum": 6.2077922077922079,
+      "maximum": 20
+    },
+    {
+      "method": "MetaQ",
+      "n": 18,
+      "mean": 7.1601731601731604,
+      "sd": 2.080784888112599,
+      "median": 7.2597402597402603,
+      "q1": 5.4935064935064943,
+      "q3": 8.7142857142857135,
+      "whisker_low": 3.6363636363636362,
+      "whisker_high": 11.246753246753247,
+      "minimum": 3.6363636363636362,
+      "maximum": 11.246753246753247
+    }
+  ],
+  "per_celltype": [
+    {
+      "method": "CAMP1",
+      "cell_type": "CD14 Monocyte",
+      "mae": 4.2857142857142856
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "CD8m T",
+      "mae": 4.883116883116883
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "CD4m T",
+      "mae": 6.5454545454545459
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "CD4n T",
+      "mae": 6.1038961038961039
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "NK",
+      "mae": 4.6753246753246751
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "B",
+      "mae": 5.3506493506493502
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "IgG PB",
+      "mae": 5.2727272727272725
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "Class-switched B",
+      "mae": 5.2727272727272725
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "IgA PB",
+      "mae": 6
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "RBC",
+      "mae": 14.727272727272727
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "CD8eff T",
+      "mae": 5.8181818181818183
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "Platelet",
+      "mae": 13.064935064935066
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "CD4 T",
+      "mae": 6.5974025974025974
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "CD16 Monocyte",
+      "mae": 4.5974025974025974
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "Neutrophil",
+      "mae": 6.0779220779220777
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "DC",
+      "mae": 3.8441558441558441
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "SC & Eosinophil",
+      "mae": 9.0649350649350655
+    },
+    {
+      "method": "CAMP1",
+      "cell_type": "Activated Granulocyte",
+      "mae": 6.5454545454545459
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "CD14 Monocyte",
+      "mae": 6.6233766233766236
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "CD8m T",
+      "mae": 3.7662337662337664
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "CD4m T",
+      "mae": 6.7532467532467528
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "CD4n T",
+      "mae": 7.220779220779221
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "NK",
+      "mae": 4.779220779220779
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "B",
+      "mae": 6.7012987012987013
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "IgG PB",
+      "mae": 6.3636363636363633
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "Class-switched B",
+      "mae": 8.675324675324676
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "IgA PB",
+      "mae": 10.025974025974026
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "RBC",
+      "mae": 13.844155844155845
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "CD8eff T",
+      "mae": 13.688311688311689
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "Platelet",
+      "mae": 17.272727272727273
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "CD4 T",
+      "mae": 10.25974025974026
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "CD16 Monocyte",
+      "mae": 5.5324675324675328
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "Neutrophil",
+      "mae": 8
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "DC",
+      "mae": 6.4155844155844157
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "SC & Eosinophil",
+      "mae": 9.2467532467532472
+    },
+    {
+      "method": "CAMP2",
+      "cell_type": "Activated Granulocyte",
+      "mae": 17.740259740259742
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "CD14 Monocyte",
+      "mae": 3.6103896103896105
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "CD8m T",
+      "mae": 4
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "CD4m T",
+      "mae": 4.3116883116883118
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "CD4n T",
+      "mae": 5.7142857142857144
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "NK",
+      "mae": 5.8181818181818183
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "B",
+      "mae": 4.9090909090909092
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "IgG PB",
+      "mae": 5.7922077922077921
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "Class-switched B",
+      "mae": 6.0519480519480515
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "IgA PB",
+      "mae": 10.415584415584416
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "RBC",
+      "mae": 15.636363636363637
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "CD8eff T",
+      "mae": 6.4935064935064934
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "Platelet",
+      "mae": 10.779220779220779
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "CD4 T",
+      "mae": 10.857142857142858
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "CD16 Monocyte",
+      "mae": 4.8571428571428568
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "Neutrophil",
+      "mae": 8.4935064935064943
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "DC",
+      "mae": 5.662337662337662
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "SC & Eosinophil",
+      "mae": 11.246753246753247
+    },
+    {
+      "method": "CAMP3",
+      "cell_type": "Activated Granulocyte",
+      "mae": 9.0389610389610393
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "CD14 Monocyte",
+      "mae": 5.5584415584415581
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "CD8m T",
+      "mae": 5.3766233766233764
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "CD4m T",
+      "mae": 6.5454545454545459
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "CD4n T",
+      "mae": 7.7922077922077921
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "NK",
+      "mae": 6.1038961038961039
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "B",
+      "mae": 6.337662337662338
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "IgG PB",
+      "mae": 4.6753246753246751
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "Class-switched B",
+      "mae": 8.5194805194805188
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "IgA PB",
+      "mae": 8.4675324675324681
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "RBC",
+      "mae": 6.2857142857142856
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "CD8eff T",
+      "mae": 5.8961038961038961
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "Platelet",
+      "mae": 5.116883116883117
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "CD4 T",
+      "mae": 8.4675324675324681
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "CD16 Monocyte",
+      "mae": 6.7272727272727275
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "Neutrophil",
+      "mae": 6.5194805194805197
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "DC",
+      "mae": 6
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "SC & Eosinophil",
+      "mae": 7.5064935064935066
+    },
+    {
+      "method": "CAMP4",
+      "cell_type": "Activated Granulocyte",
+      "mae": 6.3636363636363633
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "CD14 Monocyte",
+      "mae": 4.2857142857142856
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "CD8m T",
+      "mae": 4
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "CD4m T",
+      "mae": 5.4805194805194803
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "CD4n T",
+      "mae": 4.6233766233766236
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "NK",
+      "mae": 5.4545454545454541
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "B",
+      "mae": 7.0909090909090908
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "IgG PB",
+      "mae": 4.3116883116883118
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "Class-switched B",
+      "mae": 9.0129870129870131
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "IgA PB",
+      "mae": 7.5064935064935066
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "RBC",
+      "mae": 11.2987012987013
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "CD8eff T",
+      "mae": 5.1428571428571432
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "Platelet",
+      "mae": 11.272727272727273
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "CD4 T",
+      "mae": 8.1818181818181817
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "CD16 Monocyte",
+      "mae": 4.6753246753246751
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "Neutrophil",
+      "mae": 9.2467532467532472
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "DC",
+      "mae": 5.4545454545454541
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "SC & Eosinophil",
+      "mae": 6.8571428571428568
+    },
+    {
+      "method": "SEACells",
+      "cell_type": "Activated Granulocyte",
+      "mae": 6.6493506493506498
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "CD14 Monocyte",
+      "mae": 6.6493506493506498
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "CD8m T",
+      "mae": 4.9610389610389607
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "CD4m T",
+      "mae": 5.1688311688311686
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "CD4n T",
+      "mae": 6.779220779220779
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "NK",
+      "mae": 5.8181818181818183
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "B",
+      "mae": 5.4025974025974026
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "IgG PB",
+      "mae": 2.9350649350649349
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "Class-switched B",
+      "mae": 6.4675324675324672
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "IgA PB",
+      "mae": 4.6233766233766236
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "RBC",
+      "mae": 8.9610389610389607
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "CD8eff T",
+      "mae": 6.337662337662338
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "Platelet",
+      "mae": 9.1168831168831161
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "CD4 T",
+      "mae": 10.207792207792208
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "CD16 Monocyte",
+      "mae": 7.0389610389610393
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "Neutrophil",
+      "mae": 8.3896103896103895
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "DC",
+      "mae": 6.1558441558441555
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "SC & Eosinophil",
+      "mae": 7.8701298701298699
+    },
+    {
+      "method": "SuperCell",
+      "cell_type": "Activated Granulocyte",
+      "mae": 10.363636363636363
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "CD14 Monocyte",
+      "mae": 7.0389610389610393
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "CD8m T",
+      "mae": 2.9610389610389611
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "CD4m T",
+      "mae": 5.5844155844155843
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "CD4n T",
+      "mae": 4.2597402597402594
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "NK",
+      "mae": 5.0389610389610393
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "B",
+      "mae": 8.7012987012987004
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "IgG PB",
+      "mae": 6.6493506493506498
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "Class-switched B",
+      "mae": 8.8831168831168839
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "IgA PB",
+      "mae": 9.8441558441558445
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "RBC",
+      "mae": 8.0259740259740262
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "CD8eff T",
+      "mae": 8.5974025974025974
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "Platelet",
+      "mae": 14.571428571428571
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "CD4 T",
+      "mae": 11.558441558441558
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "CD16 Monocyte",
+      "mae": 4.8571428571428568
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "Neutrophil",
+      "mae": 8.1298701298701292
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "DC",
+      "mae": 5.5844155844155843
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "SC & Eosinophil",
+      "mae": 12.415584415584416
+    },
+    {
+      "method": "MetaCell",
+      "cell_type": "Activated Granulocyte",
+      "mae": 8.9870129870129869
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "CD14 Monocyte",
+      "mae": 7.2987012987012987
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "CD8m T",
+      "mae": 8.1558441558441555
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "CD4m T",
+      "mae": 9.7662337662337659
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "CD4n T",
+      "mae": 8.9090909090909083
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "NK",
+      "mae": 7.116883116883117
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "B",
+      "mae": 13.818181818181818
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "IgG PB",
+      "mae": 6.2077922077922079
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "Class-switched B",
+      "mae": 8.2077922077922079
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "IgA PB",
+      "mae": 9.0649350649350655
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "RBC",
+      "mae": 13.376623376623376
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "CD8eff T",
+      "mae": 9.2727272727272734
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "Platelet",
+      "mae": 20
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "CD4 T",
+      "mae": 18.467532467532468
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "CD16 Monocyte",
+      "mae": 11.012987012987013
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "Neutrophil",
+      "mae": 15.220779220779221
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "DC",
+      "mae": 10.64935064935065
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "SC & Eosinophil",
+      "mae": 12.155844155844155
+    },
+    {
+      "method": "MetaCell2",
+      "cell_type": "Activated Granulocyte",
+      "mae": 11.792207792207792
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "CD14 Monocyte",
+      "mae": 5.4025974025974026
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "CD8m T",
+      "mae": 3.6363636363636362
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "CD4m T",
+      "mae": 5.8441558441558445
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "CD4n T",
+      "mae": 5.7662337662337659
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "NK",
+      "mae": 5.1948051948051948
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "B",
+      "mae": 7.0649350649350646
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "IgG PB",
+      "mae": 7.9220779220779223
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "Class-switched B",
+      "mae": 8.8051948051948052
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "IgA PB",
+      "mae": 7.220779220779221
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "RBC",
+      "mae": 11.246753246753247
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "CD8eff T",
+      "mae": 9.0909090909090917
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "Platelet",
+      "mae": 8.7272727272727266
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "CD4 T",
+      "mae": 9.6103896103896105
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "CD16 Monocyte",
+      "mae": 4.7272727272727275
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "Neutrophil",
+      "mae": 8.675324675324676
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "DC",
+      "mae": 4.2337662337662341
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "SC & Eosinophil",
+      "mae": 7.2987012987012987
+    },
+    {
+      "method": "MetaQ",
+      "cell_type": "Activated Granulocyte",
+      "mae": 8.4155844155844157
+    }
+  ],
+  "exact_overall_mean_check": 0,
+  "software": {
+    "R": "R version 4.4.1 (2024-06-14)",
+    "ggplot2": "3.5.2"
+  }
+}

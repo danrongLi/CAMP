@@ -59,7 +59,7 @@ python camp4.py
 
 [robustness](robustness): Contains robustness experiments.
 
-[differential analysis](differential_analysis): Contains differential analysis experiments.
+[coexpression_and_differential_expression](coexpression_and_differential_expression): Contains co-expression experiments and differential analysis experiments.
 
 [docs](docs): Contains files to create the [tutorial](https://danrongli.github.io/CAMP/) web page.
 

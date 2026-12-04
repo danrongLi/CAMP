@@ -1,0 +1,252 @@
+{
+  "sources_sha256": {
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/fig6_sensitivity_20260921/weighted_logy_audit_20260922/results/goa_all_linear_y_validation.json": "ad233e3e386b6f42e4b5fb02aa8a7c83b5b240e3bad961f447bf12c1f471bfb0",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/fig6_profile_filter_sensitivity_20260926/results/go_scores.csv": "93ca20911adc31215d7485a379ffa79a3d5db1f50100eb77d890a69e5ac66f75",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/fig6_profile_filter_sensitivity_20260926/results/exclusive_pairs.csv.gz": "67bb3d538dc4df5421bf0c38fdd7d484e89b13b3abb4bcf940876e55564d9764",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/advisor_purity_profile_filters_20260928/tables/selected_partitions_near1000.csv": "58e06f7351c841d908149b589337efe39f35551b37947cbd415f33c79f3d457c",
+    "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/fig6_publication_fonts_20260924/results/A_two_cell_types_CAMP1_focus_wider_two_row_legend_validation.json": "007745b10585eb418eb3d090405eef65a1d5b3c54895a74b11a5811ecd934626"
+  },
+  "source_files_unchanged": true,
+  "all_available_top_lists_have_1000_pairs": true,
+  "available_curve_points": 373,
+  "near1000_comparisons_checked": 45,
+  "exclusive_pair_records_checked": 31840,
+  "maximum_saved_pair_mean_difference": 8.326672684688674e-17,
+  "missing_GO_pairs_retained_with_zero": true,
+  "figures": [
+    {
+      "metric": "ratio",
+      "paths": {
+        "pdf": "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/fig6_five_types_camp1_focus_20260928/output/pdf/fig6A_covid_go_weighted_goa_human_all_bh_positive_10_40_one_row_linear_x_linear_y_five_cell_types_CAMP1_focus_two_row_legend.pdf",
+        "png": "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/fig6_five_types_camp1_focus_20260928/output/png/fig6A_covid_go_weighted_goa_human_all_bh_positive_10_40_one_row_linear_x_linear_y_five_cell_types_CAMP1_focus_two_row_legend.png"
+      },
+      "y_limits": {
+        "CD8m T": [
+          0.14670213126123266,
+          1.450690469915756
+        ],
+        "CD4m T": [
+          0.5111993999514425,
+          1.6439028579818957
+        ],
+        "CD4n T": [
+          0.3140816914457295,
+          1.9909974386055755
+        ],
+        "NK": [
+          0.07578669309707398,
+          2.8262854658946845
+        ],
+        "B": [
+          0.23903592228965118,
+          1.6047858443400143
+        ]
+      },
+      "overall_title": null,
+      "cell_types": [
+        "CD8m T",
+        "CD4m T",
+        "CD4n T",
+        "NK",
+        "B"
+      ],
+      "methods": [
+        "CAMP1",
+        "CAMP2",
+        "CAMP3",
+        "CAMP4",
+        "SEACells",
+        "SuperCell",
+        "MetaCell",
+        "MetaCell2",
+        "MetaQ"
+      ],
+      "CAMP1_emphasized": true,
+      "series_styles": {
+        "CAMP1": {
+          "linewidth": 1.9949999999999999,
+          "markersize": 3.25,
+          "markeredgewidth": 0.8775000000000001,
+          "zorder": 4
+        },
+        "CAMP2": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "CAMP3": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "CAMP4": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "SEACells": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "SuperCell": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "MetaCell": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "MetaCell2": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "MetaQ": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        }
+      },
+      "fonts_pt": {
+        "labels_ticks_legend": 8,
+        "facet_titles": 8.5
+      },
+      "canvas_inches": [
+        6.8,
+        2.3
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "original_points_and_gaps_preserved": true,
+      "available_points": 373
+    },
+    {
+      "metric": "numerator",
+      "paths": {
+        "pdf": "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/fig6_five_types_camp1_focus_20260928/output/pdf/fig6A_covid_goa_weighted_numerator_top1000_five_cell_types_CAMP1_focus_two_row_legend.pdf",
+        "png": "/Users/danrongli/Documents/Playground/camp_gr_2/PBMC_batch_integration_DE/fig6_five_types_camp1_focus_20260928/output/png/fig6A_covid_goa_weighted_numerator_top1000_five_cell_types_CAMP1_focus_two_row_legend.png"
+      },
+      "y_limits": {
+        "CD8m T": [
+          0.061963230067124814,
+          0.4255240816805957
+        ],
+        "CD4m T": [
+          0.19563888360036663,
+          0.43269779258142166
+        ],
+        "CD4n T": [
+          0.11220077731758027,
+          0.4464121755986915
+        ],
+        "NK": [
+          0.051510871612283016,
+          0.3525822600579295
+        ],
+        "B": [
+          0.08892787175066008,
+          0.40990100894276094
+        ]
+      },
+      "overall_title": null,
+      "cell_types": [
+        "CD8m T",
+        "CD4m T",
+        "CD4n T",
+        "NK",
+        "B"
+      ],
+      "methods": [
+        "CAMP1",
+        "CAMP2",
+        "CAMP3",
+        "CAMP4",
+        "SEACells",
+        "SuperCell",
+        "MetaCell",
+        "MetaCell2",
+        "MetaQ"
+      ],
+      "CAMP1_emphasized": true,
+      "series_styles": {
+        "CAMP1": {
+          "linewidth": 1.9949999999999999,
+          "markersize": 3.25,
+          "markeredgewidth": 0.8775000000000001,
+          "zorder": 4
+        },
+        "CAMP2": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "CAMP3": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "CAMP4": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "SEACells": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "SuperCell": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "MetaCell": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "MetaCell2": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        },
+        "MetaQ": {
+          "linewidth": 0.95,
+          "markersize": 2.6,
+          "markeredgewidth": 0.65,
+          "zorder": 2
+        }
+      },
+      "fonts_pt": {
+        "labels_ticks_legend": 8,
+        "facet_titles": 8.5
+      },
+      "canvas_inches": [
+        6.8,
+        2.3
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "original_points_and_gaps_preserved": true,
+      "available_points": 373
+    }
+  ]
+}

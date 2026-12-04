@@ -1,0 +1,177 @@
+method,cell_type,metric,value,union_genes,common_eligible
+CAMP1,Activated Granulocyte,kendall_tau,0.4469407100999655,2451,True
+CAMP1,B,kendall_tau,0.6525709888418622,2300,True
+CAMP1,CD14 Monocyte,kendall_tau,0.5159982110912343,2398,True
+CAMP1,CD16 Monocyte,kendall_tau,0.5437630939993062,2442,True
+CAMP1,CD4 T,kendall_tau,0.08578115584771295,2826,True
+CAMP1,CD4m T,kendall_tau,0.39417583530205874,2482,True
+CAMP1,CD4n T,kendall_tau,0.4812028828828829,2388,True
+CAMP1,CD8eff T,kendall_tau,0.3425008291873963,2508,True
+CAMP1,CD8m T,kendall_tau,0.5670804554079696,2318,True
+CAMP1,Class-switched B,kendall_tau,0.37353414405986907,2604,True
+CAMP1,DC,kendall_tau,0.3164898157129,2547,True
+CAMP1,IgA PB,kendall_tau,0.625052446183953,2278,True
+CAMP1,IgG PB,kendall_tau,0.5791532990912682,2266,True
+CAMP1,NK,kendall_tau,0.5999833395038875,2351,True
+CAMP1,Neutrophil,kendall_tau,0.6127558272831487,2309,True
+CAMP1,Platelet,kendall_tau,0.35730150908530955,2624,True
+CAMP1,RBC,kendall_tau,0.0734093290097281,3005,True
+CAMP1,SC & Eosinophil,kendall_tau,-0.058356333417275245,2986,True
+CAMP1,gd T,kendall_tau,-0.04231133671742809,3069,False
+CAMP1,pDC,kendall_tau,0.37482105263157894,2568,False
+CAMP2,Activated Granulocyte,kendall_tau,0.02758176809416479,2997,True
+CAMP2,B,kendall_tau,0.5598873291466567,2354,True
+CAMP2,CD14 Monocyte,kendall_tau,0.543923273657289,2369,True
+CAMP2,CD16 Monocyte,kendall_tau,0.441739336492891,2583,True
+CAMP2,CD4 T,kendall_tau,0.05157819411917773,2922,True
+CAMP2,CD4m T,kendall_tau,0.29691491308325707,2640,True
+CAMP2,CD4n T,kendall_tau,0.4425581316058642,2467,True
+CAMP2,CD8eff T,kendall_tau,0.2763041445933313,2605,True
+CAMP2,CD8m T,kendall_tau,0.5798019252128841,2351,True
+CAMP2,Class-switched B,kendall_tau,0.1816254576175725,2776,True
+CAMP2,DC,kendall_tau,0.3554875786684332,2510,True
+CAMP2,IgA PB,kendall_tau,0.3424548760330578,2513,True
+CAMP2,IgG PB,kendall_tau,0.409551640759931,2448,True
+CAMP2,NK,kendall_tau,0.5826567596955418,2380,True
+CAMP2,Neutrophil,kendall_tau,0.19268060623070446,2782,True
+CAMP2,Platelet,kendall_tau,0.21258792578233177,2806,True
+CAMP2,RBC,kendall_tau,0.13493233082706765,2929,True
+CAMP2,SC & Eosinophil,kendall_tau,0.06634043105686835,2926,True
+CAMP2,gd T,kendall_tau,-0.2590209006679595,3321,False
+CAMP2,pDC,kendall_tau,0.020049053585710477,2876,False
+CAMP3,Activated Granulocyte,kendall_tau,0.3916547811993517,2543,True
+CAMP3,B,kendall_tau,0.5399620884602594,2504,True
+CAMP3,CD14 Monocyte,kendall_tau,0.6102978388998036,2273,True
+CAMP3,CD16 Monocyte,kendall_tau,0.40328682170542635,2613,True
+CAMP3,CD4 T,kendall_tau,-0.10037479843354068,3171,True
+CAMP3,CD4m T,kendall_tau,0.45869073238458874,2441,True
+CAMP3,CD4n T,kendall_tau,0.5351146091262823,2414,True
+CAMP3,CD8eff T,kendall_tau,0.24478056142469057,2657,True
+CAMP3,CD8m T,kendall_tau,0.5516690570096808,2395,True
+CAMP3,Class-switched B,kendall_tau,0.40708824456350456,2587,True
+CAMP3,DC,kendall_tau,0.24690655884995505,2670,True
+CAMP3,IgA PB,kendall_tau,0.46474256733123465,2430,True
+CAMP3,IgG PB,kendall_tau,0.5537984144960363,2325,True
+CAMP3,NK,kendall_tau,0.47072603164753335,2612,True
+CAMP3,Neutrophil,kendall_tau,0.22499028293798226,2750,True
+CAMP3,Platelet,kendall_tau,0.5397486965589156,2439,True
+CAMP3,RBC,kendall_tau,0.023802803516274652,3105,True
+CAMP3,SC & Eosinophil,kendall_tau,-0.22671483060354503,3229,True
+CAMP3,gd T,kendall_tau,-0.19367556468172487,3192,False
+CAMP4,Activated Granulocyte,kendall_tau,0.5884791281861839,2354,True
+CAMP4,B,kendall_tau,0.5964443227455275,2370,True
+CAMP4,CD14 Monocyte,kendall_tau,0.6136843564356436,2263,True
+CAMP4,CD16 Monocyte,kendall_tau,0.5200572235959026,2416,True
+CAMP4,CD4 T,kendall_tau,0.11967463479415671,2883,True
+CAMP4,CD4m T,kendall_tau,0.5297318918918918,2388,True
+CAMP4,CD4n T,kendall_tau,0.5195137745974955,2398,True
+CAMP4,CD8eff T,kendall_tau,0.4499352340725097,2421,True
+CAMP4,CD8m T,kendall_tau,0.5387566418703507,2412,True
+CAMP4,Class-switched B,kendall_tau,0.5567839831401475,2424,True
+CAMP4,DC,kendall_tau,0.2939683720930233,2613,True
+CAMP4,IgA PB,kendall_tau,0.6669931201942534,2236,True
+CAMP4,IgG PB,kendall_tau,0.7221641917691982,2179,True
+CAMP4,NK,kendall_tau,0.4115362842517314,2661,True
+CAMP4,Neutrophil,kendall_tau,0.6250218261185885,2375,True
+CAMP4,Platelet,kendall_tau,0.6914495005549389,2352,True
+CAMP4,RBC,kendall_tau,0.1978571029863243,2792,True
+CAMP4,SC & Eosinophil,kendall_tau,0.26672437631499846,2664,True
+CAMP4,pDC,kendall_tau,0.16057269351613823,2751,False
+SEACells,Activated Granulocyte,kendall_tau,0.4319289940828402,2437,True
+SEACells,B,kendall_tau,0.5498936326831064,2359,True
+SEACells,CD14 Monocyte,kendall_tau,0.4683084698501219,2435,True
+SEACells,CD16 Monocyte,kendall_tau,0.5015433975008443,2481,True
+SEACells,CD4 T,kendall_tau,0.07174775754281056,2840,True
+SEACells,CD4m T,kendall_tau,0.4409517651170919,2431,True
+SEACells,CD4n T,kendall_tau,0.5352692163479565,2334,True
+SEACells,CD8eff T,kendall_tau,0.34258441127694855,2508,True
+SEACells,CD8m T,kendall_tau,0.5499685999261175,2354,True
+SEACells,Class-switched B,kendall_tau,0.3586802677717565,2569,True
+SEACells,DC,kendall_tau,0.29000388475234706,2545,True
+SEACells,IgA PB,kendall_tau,0.47387917737789204,2362,True
+SEACells,IgG PB,kendall_tau,0.46510504976041284,2357,True
+SEACells,NK,kendall_tau,0.47670409711684375,2648,True
+SEACells,Neutrophil,kendall_tau,0.5983996977710615,2324,True
+SEACells,Platelet,kendall_tau,0.6013372758489127,2311,True
+SEACells,RBC,kendall_tau,0.17744602797571918,2895,True
+SEACells,SC & Eosinophil,kendall_tau,0.12041558815070463,2739,True
+SEACells,gd T,kendall_tau,-0.1247484335112555,3155,False
+SEACells,pDC,kendall_tau,0.1620846386369882,2820,False
+SuperCell,Activated Granulocyte,kendall_tau,0.35346130315081065,2635,True
+SuperCell,B,kendall_tau,0.6233612078977933,2292,True
+SuperCell,CD14 Monocyte,kendall_tau,0.512175545227029,2399,True
+SuperCell,CD16 Monocyte,kendall_tau,0.4580370848113512,2551,True
+SuperCell,CD4 T,kendall_tau,0.041440798109740086,2905,True
+SuperCell,CD4m T,kendall_tau,0.5216466979429809,2386,True
+SuperCell,CD4n T,kendall_tau,0.36689581366068624,2589,True
+SuperCell,CD8eff T,kendall_tau,0.46241557522123894,2413,True
+SuperCell,CD8m T,kendall_tau,0.45205745184183843,2480,True
+SuperCell,Class-switched B,kendall_tau,0.43698151260504203,2488,True
+SuperCell,DC,kendall_tau,0.33890485500162915,2535,True
+SuperCell,IgA PB,kendall_tau,0.5989157148483655,2270,True
+SuperCell,IgG PB,kendall_tau,0.5334401092469762,2282,True
+SuperCell,NK,kendall_tau,0.5433542795232936,2385,True
+SuperCell,Neutrophil,kendall_tau,0.5304242321970976,2482,True
+SuperCell,Platelet,kendall_tau,0.6429834024896266,2326,True
+SuperCell,RBC,kendall_tau,0.20378277254374158,2858,True
+SuperCell,SC & Eosinophil,kendall_tau,0.2509661175007772,2609,True
+SuperCell,gd T,kendall_tau,-0.22371698113207553,3359,False
+SuperCell,pDC,kendall_tau,0.3786968936303734,2594,False
+MetaCell,Activated Granulocyte,kendall_tau,0.1721298432416445,2691,True
+MetaCell,B,kendall_tau,0.5460775829914211,2341,True
+MetaCell,CD14 Monocyte,kendall_tau,0.5874268804887363,2310,True
+MetaCell,CD16 Monocyte,kendall_tau,0.223240329218107,2823,True
+MetaCell,CD4 T,kendall_tau,0.004974847762774689,2889,True
+MetaCell,CD4m T,kendall_tau,0.4573146145797,2434,True
+MetaCell,CD4n T,kendall_tau,0.5736999614346316,2297,True
+MetaCell,CD8eff T,kendall_tau,0.10860634482758622,2813,True
+MetaCell,CD8m T,kendall_tau,0.6295798998844822,2299,True
+MetaCell,Class-switched B,kendall_tau,0.2506064981949459,2801,True
+MetaCell,DC,kendall_tau,0.1512669945039051,2729,True
+MetaCell,IgA PB,kendall_tau,0.2938750380981408,2641,True
+MetaCell,IgG PB,kendall_tau,0.3177282356835485,2511,True
+MetaCell,NK,kendall_tau,0.34805662945820853,2837,True
+MetaCell,Neutrophil,kendall_tau,0.2548726513569937,2677,True
+MetaCell,Platelet,kendall_tau,0.2884169390787518,2683,True
+MetaCell,RBC,kendall_tau,0.08884000959462701,3085,True
+MetaCell,SC & Eosinophil,kendall_tau,-0.22895894760716715,3205,True
+MetaCell,pDC,kendall_tau,0.059075579809004096,2833,False
+MetaCell2,Activated Granulocyte,kendall_tau,0.09390471388958913,2984,True
+MetaCell2,B,kendall_tau,0.49821076233183864,2450,True
+MetaCell2,CD14 Monocyte,kendall_tau,0.5289775117881755,2379,True
+MetaCell2,CD16 Monocyte,kendall_tau,0.40770175438596495,2511,True
+MetaCell2,CD4 T,kendall_tau,-0.23108338692390135,3333,True
+MetaCell2,CD4m T,kendall_tau,0.42094048021643554,2479,True
+MetaCell2,CD4n T,kendall_tau,0.4809607032057911,2451,True
+MetaCell2,CD8eff T,kendall_tau,0.12389142857142858,2838,True
+MetaCell2,CD8m T,kendall_tau,0.5199439015562795,2382,True
+MetaCell2,Class-switched B,kendall_tau,0.26122446590576526,2709,True
+MetaCell2,DC,kendall_tau,0.15400915593705292,2748,True
+MetaCell2,IgA PB,kendall_tau,0.25198131967460075,2660,True
+MetaCell2,IgG PB,kendall_tau,0.4560736392742796,2406,True
+MetaCell2,NK,kendall_tau,0.5891182519280206,2362,True
+MetaCell2,Neutrophil,kendall_tau,0.3438128973660309,2652,True
+MetaCell2,Platelet,kendall_tau,0.5155685743311886,2477,True
+MetaCell2,RBC,kendall_tau,0.029901800720288117,3083,True
+MetaCell2,SC & Eosinophil,kendall_tau,-0.03996738305941846,2978,True
+MetaCell2,pDC,kendall_tau,0.12724803682642838,2847,False
+MetaQ,Activated Granulocyte,kendall_tau,0.2838676424789785,2606,True
+MetaQ,B,kendall_tau,0.6113743785850861,2308,True
+MetaQ,CD14 Monocyte,kendall_tau,0.4889466619569057,2416,True
+MetaQ,CD16 Monocyte,kendall_tau,0.4803612334801762,2476,True
+MetaQ,CD4 T,kendall_tau,0.012521839080459769,2958,True
+MetaQ,CD4m T,kendall_tau,0.3882877030162413,2509,True
+MetaQ,CD4n T,kendall_tau,0.5154636528028932,2383,True
+MetaQ,CD8eff T,kendall_tau,0.32973559101269945,2536,True
+MetaQ,CD8m T,kendall_tau,0.5657649906890131,2343,True
+MetaQ,Class-switched B,kendall_tau,0.28299575628978474,2650,True
+MetaQ,DC,kendall_tau,0.27167382249279076,2561,True
+MetaQ,IgA PB,kendall_tau,0.40510108051585914,2435,True
+MetaQ,IgG PB,kendall_tau,0.4272227058396808,2379,True
+MetaQ,NK,kendall_tau,0.49309403311465166,2601,True
+MetaQ,Neutrophil,kendall_tau,0.47889976133651546,2467,True
+MetaQ,Platelet,kendall_tau,0.46917507831534977,2437,True
+MetaQ,RBC,kendall_tau,0.1765347351610327,2879,True
+MetaQ,SC & Eosinophil,kendall_tau,0.07028115459339439,2802,True
+MetaQ,gd T,kendall_tau,-0.1879723657605033,3226,False
+MetaQ,pDC,kendall_tau,0.31545106113398796,2579,False
